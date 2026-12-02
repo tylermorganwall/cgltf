@@ -5,3 +5,8 @@ License: MIT; see package LICENSE.
 File: include/cgltf.h
 Copyright: 2018-2021 Johannes Kuhlmann
 License: MIT; see the full notice in include/cgltf.h.
+
+Component: jsmn JSON parser embedded in include/cgltf.h
+Source: https://github.com/zserge/jsmn
+Copyright: 2010 Serge A. Zaitsev
+License: MIT; see the full jsmn notice in include/cgltf.h.

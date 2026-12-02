@@ -1,6 +1,6 @@
 Package: cgltf
 Type: Package
-Title: Header-Only Library for Loading 'glTF' Models
+Title: Header-Only Library for Loading glTF Models
 Version: 1.15.0-0
 Authors@R: c(
     person("Tyler", "Morgan-Wall", email = "tylermw@gmail.com",
@@ -8,10 +8,40 @@ Authors@R: c(
         comment = c(ORCID = "0000-0002-3131-3814",
             "R package code and documentation")),
     person("Johannes", "Kuhlmann", role = c("aut", "cph"),
-        comment = "Author of the bundled cgltf library"))
+        comment = "Author of the bundled cgltf library"),
+    person("Serge A.", "Zaitsev", role = c("ctb", "cph"),
+        comment = "Author and copyright holder of the bundled jsmn parser"),
+    person("Alexander", "Wood", role = "ctb"),
+    person("Arseny", "Kapoulkine", role = "ctb"),
+    person("Arsène", "Pérard-Gayot", role = "ctb"),
+    person("bcombes", role = "ctb"),
+    person("bobby.anguelov", role = "ctb"),
+    person("Christoph", "Kubisch", role = "ctb"),
+    person("Doug", "Muir", role = "ctb"),
+    person("Edgar", "Simo-Serra", role = "ctb"),
+    person("Eugen", "Brusilovskyy", role = "ctb"),
+    person("Hunter", "Kvalevog", role = "ctb"),
+    person("Jack", "Mousseau", role = "ctb"),
+    person("Joni", "Anttalainen", role = "ctb"),
+    person("Juho", "Saarinen", role = "ctb"),
+    person("Luis", "von der Eltz", role = "ctb"),
+    person("Matthew", "Rister", role = "ctb"),
+    person("Michael", "Savage", role = "ctb"),
+    person("Pablo", "Escobar", role = "ctb"),
+    person("Philip", "Rideout", role = "ctb"),
+    person("Ray", role = "ctb"),
+    person("Romain", "Guy", role = "ctb"),
+    person("Ryan", "Griege", role = "ctb"),
+    person("Sanghoon", "Hong", role = "ctb"),
+    person("Schrottfresser", role = "ctb"),
+    person("Sergej", "Reich", role = "ctb"),
+    person("Shawn", "Hatori", role = "ctb"),
+    person("thomas", role = "ctb"),
+    person("Tuan", "Kuranes", role = "ctb"),
+    person("Vilya", "Harvey", role = "ctb"))
 Description: Provides the header-only 'cgltf' C library for reading
-    'glTF' (Graphics Library Transmission Format) 3D models and their binary
-    'GLB' representation <https://github.com/jkuhlmann/cgltf>.
+    Graphics Library Transmission Format (glTF) models and their binary
+    representation (GLB) <https://github.com/jkuhlmann/cgltf>.
     Supports scene hierarchies, mesh data, materials, skins, morph targets,
     and animation channels.
 License: MIT + file LICENSE
