@@ -33,6 +33,17 @@ The package is fully developed for its intended role as a header provider.
 The R function verifies the installation; a general R interface to cgltf is
 outside the scope of this submission.
 
+## Test coverage
+
+Open the latest successful [Coverage run](https://github.com/tylermorganwall/cgltf/actions/workflows/coverage.yaml)
+and download the **coverage-report** artifact. Extract the ZIP and open
+`index.html`; the archive includes the coverage badge (`coverage.svg`) and the
+assets used by the report.
+
+The report covers the R interface, native smoke test, and bundled cgltf header
+compiled into the package DLL. The tests exercise valid and malformed glTF
+input.
+
 ## Latest source build
 
 [Download the latest successful main source build](https://github.com/tylermorganwall/cgltf/releases/tag/source-main).
